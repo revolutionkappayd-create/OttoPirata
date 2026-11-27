@@ -1,0 +1,11 @@
+OK: private projection, wrong seat/card, stale and replay rejection
+PASS: free timer, effect resolution while paused, ultimatum and reconnect
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+PASS: reserved seats, foreign identity, reconnect, replacement, late cleanup, new room
+PASS: bounded latest snapshots, independent peers, invalidation and clear
+PASS: private hands, actual multi-card choices, stale/foreign commands, fields, Zordy vote, public acknowledgements, FIFO effect calls
+PASS: offline commands, same private hand/prompt after reconnect, watchdog hold, read recovery, FIFO calls
+PASS: cards, current revision, stable DOM/input, commands, prompts, reconnect, safe text, 3 landscape viewports
